@@ -1,0 +1,2 @@
+# vibecodecalc
+vibe coded calculator
