@@ -163,7 +163,9 @@ keysContainer.addEventListener("click", (e) => {
     return;
   }
 
-  if (value) {
+  // Number buttons only have `data-value`.
+  // Operator buttons also have `data-value`, so we must exclude them here.
+  if (value && !action) {
     handleNumber(value);
     updateDisplay();
     return;
