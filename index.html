@@ -1,0 +1,54 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BGH Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="calculator" aria-label="Calculator">
+      <header class="calculator__header">
+        <p class="calculator__eyebrow">BGH Utility Tool</p>
+        <h1 class="calculator__title">Procurement Calculator</h1>
+      </header>
+
+      <section class="calculator__screen" aria-label="Calculator display">
+        <p class="calculator__history" id="history">Ready</p>
+        <output class="calculator__display" id="display" aria-live="polite">0</output>
+      </section>
+
+      <section class="calculator__keys" aria-label="Calculator buttons">
+        <button type="button" class="btn btn--muted" data-action="clear">AC</button>
+        <button type="button" class="btn btn--muted" data-action="delete">DEL</button>
+        <button type="button" class="btn btn--muted" data-action="percent">%</button>
+        <button type="button" class="btn btn--accent" data-action="operator" data-value="/">÷</button>
+
+        <button type="button" class="btn" data-value="7">7</button>
+        <button type="button" class="btn" data-value="8">8</button>
+        <button type="button" class="btn" data-value="9">9</button>
+        <button type="button" class="btn btn--accent" data-action="operator" data-value="*">×</button>
+
+        <button type="button" class="btn" data-value="4">4</button>
+        <button type="button" class="btn" data-value="5">5</button>
+        <button type="button" class="btn" data-value="6">6</button>
+        <button type="button" class="btn btn--accent" data-action="operator" data-value="-">−</button>
+
+        <button type="button" class="btn" data-value="1">1</button>
+        <button type="button" class="btn" data-value="2">2</button>
+        <button type="button" class="btn" data-value="3">3</button>
+        <button type="button" class="btn btn--accent" data-action="operator" data-value="+">+</button>
+
+        <button type="button" class="btn btn--muted" data-action="sign">±</button>
+        <button type="button" class="btn" data-value="0">0</button>
+        <button type="button" class="btn" data-action="decimal">.</button>
+        <button type="button" class="btn btn--equal" data-action="calculate">=</button>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
